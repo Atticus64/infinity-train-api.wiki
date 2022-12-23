@@ -9,7 +9,7 @@ interface Season {
 }
 ```
 
-/src/seasons/Season.ts
+Defined in /src/seasons/Season.ts
 
 
 * interface Seasons
