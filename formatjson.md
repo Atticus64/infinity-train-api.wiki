@@ -14,6 +14,8 @@ const formatJson: (ctx: Context, data: Data) => string | Data
   @param data
 ```
 * Json to format
+
+## Returns
 ```ts
   @return {Data | string}
 ```
